@@ -1,0 +1,276 @@
+/* --- VIBRANT CINEMATIC GALAXY BACKGROUND --- */
+html, body, #root, [class="AppLayout"], [class*="PageWrapper"], .app-container, .main-content, main {
+    background-color: #04020d !important;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.2) 1px, transparent 2px),
+        radial-gradient(circle at 75% 60%, rgba(255, 255, 255, 0.15) 1px, transparent 2px),
+        radial-gradient(circle at 40% 80%, #fff 1.5px, transparent 3px),
+        radial-gradient(circle at 85% 20%, #fff 1.5px, transparent 3px),
+        radial-gradient(circle at 14% 25%, rgba(76, 29, 149, 0.4) 0%, transparent 55%),
+        radial-gradient(circle at 86% 75%, rgba(29, 78, 216, 0.35) 0%, transparent 65%),
+        linear-gradient(145deg, #050212 0%, #0c0826 45%, #180933 100%) !important;
+    background-size: 400px 400px, 550px 550px, 300px 300px, 600px 600px, 100% 100%, 100% 100%, 100% 100% !important;
+    background-attachment: fixed !important;
+    color: #f1f5f9 !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+/* --- QUESTION PAGE FIX (THE LIGHT STRIP) --- */
+[class*="Question"],
+[class*="QuestionBlock"],
+[class*="QuestionContent"],
+[class*="ProblemContainer"],
+div[style*="rgb(240, 244, 248)"],
+div[style*="rgb(244, 246, 249)"] {
+    background: rgba(18, 14, 38, 0.75) !important;
+    backdrop-filter: blur(16px) !important;
+    border: 1px solid rgba(139, 92, 246, 0.3) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+    color: #ffffff !important;
+}
+
+/* --- TASK CARD CONTAINERS WITH TOP PADDING FOR THE STAR --- */
+[class="TaskCard"],
+[class*="TaskItem"],
+div[data-testid*="task"] {
+    background: rgba(18, 14, 38, 0.75) !important;
+    backdrop-filter: blur(16px) !important;
+    border: 1px solid rgba(139, 92, 246, 0.3) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6) !important;
+    padding-top: 100px !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+/* --- FIX PARENT CONTAINER SO HEADER DOESN'T STRETCH OR OVERLAP --- */
+.problemHeaderWrapper_px9xfl-o_O-problemHeaderWrapperFixed_1gqwcr {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+}
+
+/* --- MAKE THE HEADER ITSELF SHRINK TO TEXT --- */
+.css-ylb529-ProblemHeaderWrapper,
+[class*="ProblemHeaderWrapper"] {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    width: auto !important;
+    max-width: 100% !important;
+    align-items: center !important;
+    gap: 10px !important;
+
+    padding: 10px 16px !important;
+    margin: 0 !important;
+
+    background: rgba(18, 14, 38, 0.85) !important;
+    backdrop-filter: blur(18px) !important;
+    border-radius: 14px !important;
+    border: 1px solid rgba(139, 92, 246, 0.35) !important;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.45) !important;
+
+    position: relative !important;
+    z-index: 5 !important;
+}
+
+/* --- FIX THE NUMBER (e.g., "2.") --- */
+.numberHeader_afqc1l {
+    margin-right: 8px !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+}
+
+/* --- EMBEDDED HIGH-RES BRAWL STAR TOKEN GRAPHIC --- */
+[class="TaskCard"]::before,
+[class*="TaskItem"]::before,
+div[data-testid*="task"]::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 20px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 64px !important;
+    height: 64px !important;
+    background-image: url('data:image/svg+xml;utf8,') !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    filter: drop-shadow(0 0 10px rgba(255, 193, 7, 0.4)) !important;
+}
+
+/* --- TRANSLUCENT WELCOME HEADER BANNER --- */
+div[class="WelcomeBanner"],
+[class*="DashboardHeader"] {
+    background: rgba(15, 12, 35, 0.35) !important;
+    backdrop-filter: blur(14px) !important;
+    border: 1px solid rgba(139, 92, 246, 0.2) !important;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* --- RE-STABILIZE INTERNAL ALIGNMENT RULES --- */
+[class="TaskCard"] div,
+div[data-testid*="task"] div,
+[class*="CardHeader"],
+[class*="CardContent"] {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+/* --- HIGH APPARENTNESS TEXT RULES --- */
+p, span, h1, h2, h3, h4, text, .katex, .MathJax, span.math {
+    color: #ffffff !important;
+}
+
+div[style="background-color"] p,
+div[style*="background-color"] span,
+div:has(> span) p,
+div:has(> p) p {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* --- TEXT CAPSULE HIGHLIGHT (SAFE FOR MATH INPUTS) --- */
+div:has(> p):not([class*="math"]):not([class*="Math"]):not([class*="mq"]) {
+    background: #1b68e261 !important;
+    border: 1px solid rgba(56, 189, 248, 0.4) !important;
+    border-radius: 12px !important;
+}
+/* --- MAKE ALL MATHS NUMBERS BLACK --- */
+.mq-editable-field,
+.mq-root-block,
+.mq-text,
+.mq-non-leaf,
+.mq-empty {
+    color: #000000 !important;
+}
+
+
+
+div:has(svg),
+div:has(input) {
+    background: transparent !important;
+    border: none !important;
+}
+
+/* --- PROGRESS BAR GLASS TRACK OVERRIDES --- */
+div[style="background-color: rgb(255, 255, 255)"],
+div[style*="background: rgb(255, 255, 255)"],
+div[style*="background-color:#ffffff"],
+div[style*="background:#ffffff"],
+div:has(> [class*="progress-bar"]),
+[class*="ProgressBar"] {
+    background: rgba(255, 255, 255, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    backdrop-filter: blur(8px) !important;
+    border-radius: 25px !important;
+}
+
+div[style*="background-color: rgb(103, 58, 183)"],
+div[style*="background-color:#673ab7"],
+[class*="progress-bar-fill"],
+div[role="progressbar"] > div {
+    background: linear-gradient(90deg, #7c3aed, #38bdf8) !important;
+    box-shadow: 0 0 14px rgba(56, 189, 248, 0.6) !important;
+}
+
+/* --- POINTS GLOW --- */
+div:has(> img) span,
+span:has(+ img),
+span[style="color: rgb(183, 110, 0)"] {
+    color: #fde047 !important;
+    font-weight: 800 !important;
+    text-shadow: 0 0 8px rgba(253, 224, 71, 0.5) !important;
+}
+
+/* --- FOOTER BADGES & PROGRESS BLOCKS --- */
+div[style="background-color: rgb(245, 245, 245)"],
+div[style*="background: rgb(245, 245, 245)"],
+[class*="DueDate"],
+[class*="Deadline"] {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    border-radius: 8px !important;
+}
+
+svg, path, [style*="fill: rgb(117, 117, 117)"] {
+    fill: #38bdf8 !important;
+    color: #38bdf8 !important;
+}
+
+/* --- MILESTONE BLOCKS --- */
+div[style="border-radius: 4px"] {
+    background-color: rgba(255, 255, 255, 0.25) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* --- BUTTON DESIGNS --- */
+button, .btn, [class="Button"], [class*="ViewAll"], button[style*="background: rgb(103, 58, 183)"] {
+    background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%) !important;
+    border: 1px solid rgba(167, 139, 250, 0.4) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 8px 24px rgba(124, 58, 237, 0.3) !important;
+    transition: all 0.2s ease !important;
+}
+
+button:hover, .btn:hover {
+    background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%) !important;
+    box-shadow: 0 12px 30px rgba(139, 92, 246, 0.5) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* --- INTERFACES & UTILITY SYSTEMS --- */
+header, nav, .navbar, [class="Header"] {
+    background: rgba(12, 8, 38, 0.7) !important;
+    backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+input, textarea, [class*="MathInput"] {
+    background-color: rgba(15, 12, 30, 0.8) !important;
+    border: 1px solid rgba(139, 92, 246, 0.4) !important;
+    color: #ffffff !important;
+}
+
+.katex, .MathJax, span.math {
+    color: #38bdf8 !important;
+}
+
+/* --- SCROLLBARS --- */
+::-webkit-scrollbar {
+    width: 6px !important;
+    height: 6px !important;
+}
+::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-radius: 10px !important;
+}
+/* --- ONLY MAKE TEXT BLACK INSIDE THE ANSWER BOX --- */
+.mq-editable-field,
+.mq-editable-field *,
+.mq-root-block,
+.mq-root-block *,
+.mq-text,
+.mq-non-leaf,
+.mq-empty {
+    color: #000000 !important;
+}
+
+/* --- DARK MODE FOR HOMEPAGE ASSIGNED TASKS WRAPPER --- */
+.css-1u3rtbi {
+    background: rgba(18, 14, 38, 0.85) !important;
+    border: 1px solid rgba(139, 92, 246, 0.35) !important;
+    border-radius: 14px !important;
+    backdrop-filter: blur(14px) !important;
+    color: #ffffff !important;
+    padding: 20px !important;
+}
